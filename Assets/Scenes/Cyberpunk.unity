@@ -16646,6 +16646,10 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 2692373483933110751, guid: d507a2aa1a76e614bbbe7af32d53a33f, type: 3}
+      propertyPath: far clip plane
+      value: 10000
+      objectReference: {fileID: 0}
     - target: {fileID: 3681902878910099792, guid: d507a2aa1a76e614bbbe7af32d53a33f, type: 3}
       propertyPath: canGlide
       value: 0
@@ -55746,7 +55750,7 @@ MonoBehaviour:
   priority: 0
   blendDistance: 0
   weight: 1
-  sharedProfile: {fileID: 11400000, guid: 1ca25609d6c3d2d41af99786d2d638a8, type: 2}
+  sharedProfile: {fileID: 11400000, guid: 856a9ea6f609cdf409275f0f3f804d90, type: 2}
 --- !u!4 &1414440959
 Transform:
   m_ObjectHideFlags: 0
@@ -72380,7 +72384,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2750532869192471978, guid: 8bcb434e00f03464a8805a1456935ef1, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3691627958474279842, guid: 8bcb434e00f03464a8805a1456935ef1, type: 3}
       propertyPath: m_LocalPosition.x

@@ -281,7 +281,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1643348115847228925, guid: 7a4cf61ceacd876449595bccc98e2a2d, type: 3}
       propertyPath: text
-      value: "Bot\xE3o esquerdo do mouse para Dash."
+      value: "Bot\xE3o esquerdo do mouse para se impulsionar."
       objectReference: {fileID: 0}
     - target: {fileID: 1643348115847228925, guid: 7a4cf61ceacd876449595bccc98e2a2d, type: 3}
       propertyPath: textDelay

@@ -52,6 +52,7 @@ public class NPCDialogue : MonoBehaviour
         NPCCamera.SetActive(true);
         playerObj.SetActive(false);
         playerCamObj.SetActive(false);
+
         if (singleTimeTrigger)
         {
             if (!alreadyTriggered)
@@ -82,7 +83,7 @@ public class NPCDialogue : MonoBehaviour
                     foreach (string text in dialogueLines)
                     {
                         StartCoroutine(npcBubbleScript.CreateTextBubble(dialogueName, text, dialogueSprite, textDelay, dialogueSfx));
-                        yield return new WaitForSeconds(2f);
+                        yield return new WaitForSeconds(text.Length * textDelay + 2f);
                     }
 
                     if (dialogueFeature == SpecialDialogueFeature.desir)
@@ -123,12 +124,17 @@ public class NPCDialogue : MonoBehaviour
                 foreach (string text in dialogueLines)
                 {
                     StartCoroutine(npcBubbleScript.CreateTextBubble(dialogueName, text, dialogueSprite, textDelay, dialogueSfx));
-                    yield return new WaitForSeconds(2f);
+                    yield return new WaitForSeconds(text.Length * textDelay + 2f);
                 }
 
                 if (dialogueFeature == SpecialDialogueFeature.desir)
                 {
                     SceneManager.LoadScene(4);
+                }
+
+                if (dialogueFeature == SpecialDialogueFeature.ruido)
+                {
+                    SceneManager.LoadScene(12);
                 }
             }
         }

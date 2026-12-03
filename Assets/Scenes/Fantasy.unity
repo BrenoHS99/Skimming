@@ -41768,13 +41768,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1414440957}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -42.391476, y: -6.1182747, z: 31.277222}
+  m_LocalRotation: {x: -0.5133249, y: -0.00002741187, z: 0.000034303237, w: 0.8581944}
+  m_LocalPosition: {x: -118.2, y: 84.1, z: 1395.5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: -61.771, y: -0.01, z: 0.011}
 --- !u!1 &1414837271
 GameObject:
   m_ObjectHideFlags: 0
@@ -52604,11 +52604,24 @@ PrefabInstance:
       objectReference: {fileID: 823901279138762503}
     - target: {fileID: 5322663553199234063, guid: 8bcb434e00f03464a8805a1456935ef1, type: 3}
       propertyPath: dialogueLines.Array.size
-      value: 1
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 5322663553199234063, guid: 8bcb434e00f03464a8805a1456935ef1, type: 3}
       propertyPath: 'dialogueLines.Array.data[0]'
-      value: melina eu sou
+      value: "Ol\xE1, eu sou Melina! Tudo bem?"
+      objectReference: {fileID: 0}
+    - target: {fileID: 5322663553199234063, guid: 8bcb434e00f03464a8805a1456935ef1, type: 3}
+      propertyPath: 'dialogueLines.Array.data[1]'
+      value: "Sobre o sol, eu n\xE3o sei bem o que aconteceu com a chama..."
+      objectReference: {fileID: 0}
+    - target: {fileID: 5322663553199234063, guid: 8bcb434e00f03464a8805a1456935ef1, type: 3}
+      propertyPath: 'dialogueLines.Array.data[2]'
+      value: "Mas sei que ela aguarda por aquele corajoso o suficiente para alcan\xE7\xE1-la."
+      objectReference: {fileID: 0}
+    - target: {fileID: 5322663553199234063, guid: 8bcb434e00f03464a8805a1456935ef1, type: 3}
+      propertyPath: 'dialogueLines.Array.data[3]'
+      value: "Se quiser tentar, suba nos troncos que est\xE3o logo ap\xF3s a fogueira,
+        e boa sorte!"
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
