@@ -20,17 +20,17 @@ MonoBehaviour:
     m_OverrideState: 1
     m_Value: 0.1
   intensity:
-    m_OverrideState: 1
-    m_Value: 2.05
+    m_OverrideState: 0
+    m_Value: 1
   scatter:
-    m_OverrideState: 1
+    m_OverrideState: 0
     m_Value: 0.297
   clamp:
     m_OverrideState: 0
     m_Value: 65472
   tint:
     m_OverrideState: 0
-    m_Value: {r: 1, g: 0.41291898, b: 0, a: 1}
+    m_Value: {r: 0.5822918, g: 0.48867923, b: 1, a: 1}
   highQualityFiltering:
     m_OverrideState: 0
     m_Value: 0
@@ -71,7 +71,7 @@ MonoBehaviour:
     m_Value: 15
   colorFilter:
     m_OverrideState: 1
-    m_Value: {r: 1, g: 0.95481646, b: 0.740566, a: 1}
+    m_Value: {r: 0.86415094, g: 0.5907942, b: 0.40272692, a: 1}
   hueShift:
     m_OverrideState: 0
     m_Value: 87
