@@ -45,7 +45,7 @@ public class PauseController : MonoBehaviour
             Cursor.lockState = CursorLockMode.Locked;
             Cursor.visible = false;
 
-            SceneManager.LoadScene(2);
+            SceneManager.LoadScene(0);
         }
     }
 }
