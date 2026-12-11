@@ -15,7 +15,8 @@ public class MainMenuOptions : MonoBehaviour
         start,
         config,
         credits,
-        exit
+        exit,
+        leaveCredits
     }
 
     private MenuOptions menuButton;
@@ -36,6 +37,9 @@ public class MainMenuOptions : MonoBehaviour
             case 3:
 				menuButton = MenuOptions.exit;
 				break;
+            case 4:
+                menuButton = MenuOptions.leaveCredits;
+                break;
             default:
                 menuButton = MenuOptions.exit;
                 break;
@@ -53,7 +57,11 @@ public class MainMenuOptions : MonoBehaviour
 		{
             Application.Quit();
 		}
-	}
+        if (menuButton == MenuOptions.leaveCredits)
+        {
+            SceneManager.LoadScene(0);
+        }
+    }
 
     public void SelectButton(string name)
     {
